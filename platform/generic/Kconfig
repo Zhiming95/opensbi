@@ -96,6 +96,14 @@ config PLATFORM_SPACEMIT_K1
 	select FDT_HSM_SPACEMIT
 	default n
 
+config PLATFORM_CANGYAO_RV64
+	bool "Cangyao-RV64 SoC support"
+	select FDT_IRQCHIP_APLIC
+	select FDT_IRQCHIP_IMSIC
+	select FDT_SERIAL_UART8250
+	select FDT_TIMER_MTIMER
+	default n
+
 config CPU_MIPS_P8700
 	bool
 	default n
